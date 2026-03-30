@@ -1,4 +1,4 @@
-Hi, I'm Rakeshdatta Adapa
+Hi, I'm Rakesh
 I work in cybersecurity — mostly on the defensive side. Over the past few years I've been focused on building detection logic, tightening up cloud environments, and making incident response a bit less chaotic when things actually go wrong.
 Right now I'm interested in roles that sit at the intersection of Blue Team and cloud security, where the work involves real engineering, not just clicking through dashboards.
 
